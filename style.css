@@ -1,0 +1,32 @@
+body {
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    min-height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.page-header {
+    background-color: #0077b6;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.main-article {
+    background-color: #f1f1f1;
+    padding: 20px;
+}
+
+.page-footer {
+    background-color: #023e8a;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+#gambar-artikel {
+    float: left;
+    margin: 10px 15px 10px 0;
+    border-radius: 8px;
+}
